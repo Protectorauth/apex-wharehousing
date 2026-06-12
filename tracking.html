@@ -1,0 +1,145 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Track Shipment — Apex Warehousing Solutions Ltd</title>
+  <meta name="description" content="Track your shipment with Apex Warehousing Solutions. Demo tracking interface.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="icon" href="images/apex-logo-mark.png" type="image/png">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sections.css">
+  <link rel="stylesheet" href="styles/tracking.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo"><img src="images/apex-logo.png" alt="Apex Warehousing Solutions" class="logo-img"></a>
+      <div class="navbar-nav">
+        <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="network.html" class="nav-link">Network</a><a href="tracking.html" class="nav-link active">Tracking</a><a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="lang-toggle" aria-label="Toggle language">EN / MI</button>
+        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-panel">
+    <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="network.html" class="nav-link">Network</a><a href="tracking.html" class="nav-link">Tracking</a><a href="contact.html" class="nav-link">Contact</a>
+    <div class="navbar-actions-mobile"><button class="lang-toggle lang-toggle-mobile">EN / MI</button><a href="contact.html" class="btn btn-primary btn-full">Get a Quote</a></div>
+  </div>
+
+  <section class="page-hero grid-overlay tracking-hero">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Home</a> &gt; <span>Tracking</span></nav>
+      <h1 class="page-title" data-en="Track Your Shipment" data-mi="Aroturuki i to Utanga">Track Your Shipment</h1>
+      <p class="page-title-mi" data-en="Aroturuki i to Utanga" data-mi="Track Your Shipment">Aroturuki i to Utanga</p>
+      <p class="page-subtitle" data-en="Enter a tracking number to view shipment status" data-mi="Whakauruhia he tau aroturuki ki te tiro i te tuunga utanga">Enter a tracking number to view shipment status</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container">
+      <div class="tracking-input-section">
+        <form id="tracking-form" class="tracking-form">
+          <input type="text" id="tracking-input" class="tracking-input" placeholder="e.g. APX-2024-NZ-00123" data-en="e.g. APX-2024-NZ-00123" data-mi="hei tauira APX-2024-NZ-00123" aria-label="Tracking number">
+          <button type="submit" class="btn btn-primary" data-en="Track" data-mi="Aroturuki">Track</button>
+        </form>
+      </div>
+
+      <div id="tracking-result" class="tracking-result">
+        <div class="shipment-summary grid-overlay">
+          <div class="summary-grid">
+            <div class="summary-item">
+              <span class="summary-label" data-en="Tracking ID" data-mi="ID Aroturuki">Tracking ID</span>
+              <span class="summary-value">APX-2024-NZ-00123</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label" data-en="Status" data-mi="Tuunga">Status</span>
+              <span class="summary-value status">IN TRANSIT</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label" data-en="Origin" data-mi="Pūtake">Origin</span>
+              <span class="summary-value">Auckland Distribution Centre</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label" data-en="Destination" data-mi="Whāinga">Destination</span>
+              <span class="summary-value">Wellington Cold Storage</span>
+            </div>
+            <div class="summary-item">
+              <span class="summary-label" data-en="ETA" data-mi="Te Wa Tae Atu">ETA</span>
+              <span class="summary-value">2024-06-14, 14:30 NZST</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="progress-tracker">
+          <div class="progress-steps">
+            <div class="progress-bar-track"><div class="progress-bar-fill"></div></div>
+            <div class="progress-step completed">
+              <div class="progress-dot"></div>
+              <span class="progress-label" data-en="Order Placed" data-mi="Ota Tukuna">Order Placed</span>
+            </div>
+            <div class="progress-step completed">
+              <div class="progress-dot"></div>
+              <span class="progress-label" data-en="Picked" data-mi="Kōwhiria">Picked</span>
+            </div>
+            <div class="progress-step current">
+              <div class="progress-dot"></div>
+              <span class="progress-label" data-en="In Transit" data-mi="Kei te Neke">In Transit</span>
+            </div>
+            <div class="progress-step">
+              <div class="progress-dot"></div>
+              <span class="progress-label" data-en="Out for Delivery" data-mi="Mo te Tukunga">Out for Delivery</span>
+            </div>
+            <div class="progress-step">
+              <div class="progress-dot"></div>
+              <span class="progress-label" data-en="Delivered" data-mi="Kua Tukuna">Delivered</span>
+            </div>
+          </div>
+        </div>
+
+        <div class="status-log">
+          <div class="status-log-entry"><span class="log-time">[09:12]</span> Order received at Auckland DC</div>
+          <div class="status-log-entry"><span class="log-time">[11:45]</span> Item picked and packed</div>
+          <div class="status-log-entry"><span class="log-time">[13:20]</span> Departed Auckland DC</div>
+          <div class="status-log-entry"><span class="log-time">[—:—]</span> En route to Wellington Cold Storage</div>
+        </div>
+
+        <div class="demo-note">
+          <i class="ph ph-info"></i>
+          <span data-en="This is a demo tracking interface. Live tracking requires account login." data-mi="He whakatauira aroturuki tenei. Me uru atu ki te kaute mo te aroturuki ora.">This is a demo tracking interface. Live tracking requires account login.</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <footer class="footer grid-overlay">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-logo">
+          <a href="index.html" class="navbar-logo footer-logo-link"><img src="images/apex-logo.png" alt="Apex Warehousing Solutions" class="logo-img logo-img-footer"></a>
+          <p class="footer-tagline">Precision Logistics Across Aotearoa</p>
+          <div class="footer-social"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-facebook"></i></a></div>
+        </div>
+        <div class="footer-col"><h4 class="footer-heading">Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="tracking.html">Tracking</a><a href="contact.html">Contact</a></div></div>
+        <div class="footer-col"><h4 class="footer-heading">Services</h4><div class="footer-links"><a href="services.html">Warehousing</a><a href="services.html">Freight</a><a href="services.html">3PL</a></div></div>
+        <div class="footer-col"><h4 class="footer-heading">Contact</h4><div class="footer-contact-item"><div class="footer-contact-label">HQ</div><div class="footer-contact-value">Auckland, New Zealand</div></div><span class="badge-orange">24/7 Operations Line</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="ticker-track"><span class="ticker-item">© 2024 Apex Warehousing Solutions Ltd <span class="ticker-sep">|</span></span><span class="ticker-item">Est. 2012 <span class="ticker-sep">|</span></span></div></div>
+    <p class="footer-maori-line">Hangaia ki te pono, kawea ki te wa tika</p>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/tracking.js"></script>
+</body>
+</html>

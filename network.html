@@ -1,0 +1,192 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>Our Network — Apex Warehousing Solutions Ltd</title>
+  <meta name="description" content="Five strategic locations across New Zealand. Auckland, Hamilton, Wellington, Christchurch, and Dunedin.">
+  <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.0/css/all.min.css">
+  <script src="https://unpkg.com/@phosphor-icons/web"></script>
+  <link rel="icon" href="images/apex-logo-mark.png" type="image/png">
+  <link rel="stylesheet" href="styles/base.css">
+  <link rel="stylesheet" href="styles/navbar.css">
+  <link rel="stylesheet" href="styles/hero.css">
+  <link rel="stylesheet" href="styles/components.css">
+  <link rel="stylesheet" href="styles/sections.css">
+  <link rel="stylesheet" href="styles/map.css">
+  <link rel="stylesheet" href="styles/responsive.css">
+</head>
+<body>
+  <nav class="navbar">
+    <div class="container">
+      <a href="index.html" class="navbar-logo"><img src="images/apex-logo.png" alt="Apex Warehousing Solutions" class="logo-img"></a>
+      <div class="navbar-nav">
+        <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="network.html" class="nav-link active">Network</a><a href="tracking.html" class="nav-link">Tracking</a><a href="contact.html" class="nav-link">Contact</a>
+      </div>
+      <div class="navbar-actions">
+        <button class="lang-toggle" aria-label="Toggle language">EN / MI</button>
+        <a href="contact.html" class="btn btn-primary">Get a Quote</a>
+        <button class="hamburger" aria-label="Open menu"><span></span><span></span><span></span></button>
+      </div>
+    </div>
+  </nav>
+  <div class="mobile-overlay"></div>
+  <div class="mobile-panel">
+    <a href="index.html" class="nav-link">Home</a><a href="about.html" class="nav-link">About</a><a href="services.html" class="nav-link">Services</a><a href="network.html" class="nav-link">Network</a><a href="tracking.html" class="nav-link">Tracking</a><a href="contact.html" class="nav-link">Contact</a>
+    <div class="navbar-actions-mobile"><button class="lang-toggle lang-toggle-mobile">EN / MI</button><a href="contact.html" class="btn btn-primary btn-full">Get a Quote</a></div>
+  </div>
+
+  <section class="page-hero grid-overlay">
+    <div class="container">
+      <nav class="breadcrumb"><a href="index.html">Home</a> &gt; <span>Network</span></nav>
+      <h1 class="page-title" data-en="Our Network" data-mi="To Matou Hanganga">Our Network</h1>
+      <p class="page-title-mi" data-en="To Matou Hanganga" data-mi="Our Network">To Matou Hanganga</p>
+      <p class="page-subtitle" data-en="Five strategic locations. One connected system." data-mi="E rima nga waahi rautaki. Kotahi te punaha hono.">Five strategic locations. One connected system.</p>
+    </div>
+  </section>
+
+  <section class="section">
+    <div class="container network-map-section">
+      <div class="map-container large reveal">
+        <svg class="nz-map" viewBox="0 0 400 600" xmlns="http://www.w3.org/2000/svg">
+          <path class="island" d="M160,40 C200,30 260,35 280,60 C300,85 290,120 275,150 C295,170 310,200 300,230 C310,260 295,280 270,270 C250,290 220,285 200,270 C180,255 165,230 155,200 C145,170 140,140 150,110 C155,80 150,55 160,40Z"/>
+          <path class="island" d="M170,310 C200,300 240,305 260,325 C275,345 270,380 260,410 C255,440 250,470 245,500 C240,530 230,560 220,580 C210,570 195,550 185,520 C175,490 165,460 160,430 C155,400 155,370 160,340 C165,325 170,310 170,310Z"/>
+          <g class="map-routes">
+            <path class="route-path" d="M220,85 L200,135"/>
+            <path class="route-path" d="M200,135 L215,225"/>
+            <path class="route-path" d="M215,225 L195,385"/>
+            <path class="route-path" d="M195,385 L210,485"/>
+            <path class="route-path" d="M220,85 L215,225"/>
+            <path class="route-path" d="M220,85 L195,385"/>
+          </g>
+          <g class="map-marker diamond" data-facility="auckland" transform="translate(220,85)">
+            <rect class="marker-shape" x="-6" y="-6" width="12" height="12" transform="rotate(45)" rx="1"/>
+            <circle class="marker-pulse" cx="0" cy="0" r="6"/>
+          </g>
+          <g class="map-marker diamond" data-facility="hamilton" transform="translate(200,135)">
+            <rect class="marker-shape" x="-5" y="-5" width="10" height="10" transform="rotate(45)" rx="1"/>
+          </g>
+          <g class="map-marker diamond" data-facility="wellington" transform="translate(215,225)">
+            <rect class="marker-shape" x="-5" y="-5" width="10" height="10" transform="rotate(45)" rx="1"/>
+          </g>
+          <g class="map-marker diamond" data-facility="christchurch" transform="translate(195,385)">
+            <rect class="marker-shape" x="-5" y="-5" width="10" height="10" transform="rotate(45)" rx="1"/>
+          </g>
+          <g class="map-marker diamond" data-facility="dunedin" transform="translate(210,485)">
+            <rect class="marker-shape" x="-5" y="-5" width="10" height="10" transform="rotate(45)" rx="1"/>
+          </g>
+        </svg>
+        <div class="map-tooltip">
+          <div class="map-tooltip-name"></div>
+          <div class="map-tooltip-size"></div>
+        </div>
+      </div>
+
+      <div class="facility-grid stagger-children">
+        <div class="facility-card" data-facility="auckland">
+          <div class="facility-coords">-36.8485° S, 174.7633° E</div>
+          <h3 class="facility-name">Auckland (HQ)</h3>
+          <div class="facility-size">45,000 m²</div>
+          <div class="facility-tags">
+            <span class="tag">Warehousing</span><span class="tag">3PL</span><span class="tag">Cold Storage</span>
+          </div>
+        </div>
+        <div class="facility-card" data-facility="hamilton">
+          <div class="facility-coords">-37.7870° S, 175.2793° E</div>
+          <h3 class="facility-name">Hamilton</h3>
+          <div class="facility-size">32,000 m²</div>
+          <div class="facility-tags">
+            <span class="tag">Distribution</span><span class="tag">Freight</span>
+          </div>
+        </div>
+        <div class="facility-card" data-facility="wellington">
+          <div class="facility-coords">-41.2865° S, 174.7762° E</div>
+          <h3 class="facility-name">Wellington</h3>
+          <div class="facility-size">28,000 m²</div>
+          <div class="facility-tags">
+            <span class="tag">Cold Storage</span><span class="tag">Cross-Docking</span>
+          </div>
+        </div>
+        <div class="facility-card" data-facility="christchurch">
+          <div class="facility-coords">-43.5321° S, 172.6362° E</div>
+          <h3 class="facility-name">Christchurch</h3>
+          <div class="facility-size">38,000 m²</div>
+          <div class="facility-tags">
+            <span class="tag">Warehousing</span><span class="tag">Customs</span>
+          </div>
+        </div>
+        <div class="facility-card" data-facility="dunedin">
+          <div class="facility-coords">-45.8788° S, 170.5028° E</div>
+          <h3 class="facility-name">Dunedin</h3>
+          <div class="facility-size">37,000 m²</div>
+          <div class="facility-tags">
+            <span class="tag">Distribution</span><span class="tag">Storage</span>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="capacity-section bg-steel-dark grid-overlay">
+    <div class="container">
+      <p class="section-label" data-en="Capacity" data-mi="Te Kaha">Capacity</p>
+      <h2 class="section-title text-pale" data-en="Utilization Dashboard" data-mi="Paemana Whakamahi">Utilization Dashboard</h2>
+      <div class="capacity-bars reveal">
+        <div class="capacity-item">
+          <span class="capacity-label">Auckland</span>
+          <div class="capacity-track"><div class="capacity-fill" style="--fill-width: 87%"></div></div>
+          <span class="capacity-pct">87%</span>
+        </div>
+        <div class="capacity-item">
+          <span class="capacity-label">Hamilton</span>
+          <div class="capacity-track"><div class="capacity-fill" style="--fill-width: 72%"></div></div>
+          <span class="capacity-pct">72%</span>
+        </div>
+        <div class="capacity-item">
+          <span class="capacity-label">Wellington</span>
+          <div class="capacity-track"><div class="capacity-fill" style="--fill-width: 91%"></div></div>
+          <span class="capacity-pct">91%</span>
+        </div>
+        <div class="capacity-item">
+          <span class="capacity-label">Christchurch</span>
+          <div class="capacity-track"><div class="capacity-fill" style="--fill-width: 65%"></div></div>
+          <span class="capacity-pct">65%</span>
+        </div>
+        <div class="capacity-item">
+          <span class="capacity-label">Dunedin</span>
+          <div class="capacity-track"><div class="capacity-fill" style="--fill-width: 78%"></div></div>
+          <span class="capacity-pct">78%</span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <section class="cta-banner bg-orange grid-overlay-orange">
+    <div class="container">
+      <h2 class="cta-title" data-en="Expand Your Reach Across Aotearoa" data-mi="Whakawhanuihia to Toro Puta noa i Aotearoa">Expand Your Reach Across Aotearoa</h2>
+      <a href="contact.html" class="btn btn-dark" data-en="Get a Quote" data-mi="Tonoa he Utu">Get a Quote</a>
+    </div>
+  </section>
+
+  <footer class="footer grid-overlay">
+    <div class="container">
+      <div class="footer-grid">
+        <div class="footer-col footer-logo">
+          <a href="index.html" class="navbar-logo footer-logo-link"><img src="images/apex-logo.png" alt="Apex Warehousing Solutions" class="logo-img logo-img-footer"></a>
+          <p class="footer-tagline">Precision Logistics Across Aotearoa</p>
+          <div class="footer-social"><a href="#"><i class="fab fa-linkedin"></i></a><a href="#"><i class="fab fa-facebook"></i></a></div>
+        </div>
+        <div class="footer-col"><h4 class="footer-heading">Quick Links</h4><div class="footer-links"><a href="index.html">Home</a><a href="network.html">Network</a><a href="contact.html">Contact</a></div></div>
+        <div class="footer-col"><h4 class="footer-heading">Services</h4><div class="footer-links"><a href="services.html">Warehousing</a><a href="services.html">Freight</a><a href="services.html">3PL</a></div></div>
+        <div class="footer-col"><h4 class="footer-heading">Contact</h4><div class="footer-contact-item"><div class="footer-contact-label">HQ</div><div class="footer-contact-value">Auckland, New Zealand</div></div><span class="badge-orange">24/7 Operations Line</span></div>
+      </div>
+    </div>
+    <div class="footer-bottom"><div class="ticker-track"><span class="ticker-item">© 2024 Apex Warehousing Solutions Ltd <span class="ticker-sep">|</span></span><span class="ticker-item">Est. 2012 <span class="ticker-sep">|</span></span></div></div>
+    <p class="footer-maori-line">Hangaia ki te pono, kawea ki te wa tika</p>
+  </footer>
+
+  <script src="js/language.js"></script>
+  <script src="js/main.js"></script>
+  <script src="js/map.js"></script>
+</body>
+</html>

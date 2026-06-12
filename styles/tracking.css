@@ -1,0 +1,208 @@
+.tracking-hero {
+  padding-bottom: 2rem;
+}
+
+.tracking-input-section {
+  max-width: 700px;
+  margin: 0 auto 3rem;
+}
+
+.tracking-form {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 0;
+}
+
+.tracking-input {
+  font-family: var(--font-mono);
+  font-size: 1.1rem;
+  padding: 1rem 1.25rem;
+  border: 2px solid var(--steel-fog);
+  border-right: none;
+  border-radius: 2px 0 0 2px;
+  background: var(--white);
+  color: var(--text-dark);
+}
+
+.tracking-input:focus {
+  outline: none;
+  border-color: var(--orange-bright);
+}
+
+.tracking-form .btn {
+  border-radius: 0 2px 2px 0;
+  padding: 1rem 2rem;
+}
+
+.tracking-result {
+  display: none;
+  max-width: 900px;
+  margin: 0 auto;
+}
+
+.tracking-result.show {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+/* Shipment Summary */
+.shipment-summary {
+  background: var(--steel-dark);
+  padding: 2rem;
+  border-radius: 2px;
+  margin-bottom: 2rem;
+  position: relative;
+}
+
+.summary-grid {
+  display: grid;
+  grid-template-columns: repeat(2, 1fr);
+  gap: 1.25rem;
+}
+
+.summary-item {
+  display: grid;
+  gap: 0.25rem;
+}
+
+.summary-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--steel-pale);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.summary-value {
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  color: var(--white);
+}
+
+.summary-value.status {
+  color: var(--orange-bright);
+  font-weight: 500;
+}
+
+/* Progress Tracker */
+.progress-tracker {
+  margin-bottom: 2rem;
+}
+
+.progress-steps {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 0;
+  position: relative;
+  margin-bottom: 1rem;
+}
+
+.progress-step {
+  text-align: center;
+  position: relative;
+  z-index: 2;
+}
+
+.progress-dot {
+  width: 16px;
+  height: 16px;
+  border-radius: 50%;
+  background: var(--steel-fog);
+  border: 2px solid var(--steel-pale);
+  margin: 0 auto 0.75rem;
+  transition: all 0.3s ease;
+}
+
+.progress-step.completed .progress-dot {
+  background: var(--orange-bright);
+  border-color: var(--orange-bright);
+}
+
+.progress-step.current .progress-dot {
+  background: var(--orange-bright);
+  border-color: var(--orange-bright);
+  animation: pulseDot 1.5s ease infinite;
+}
+
+@keyframes pulseDot {
+  0%, 100% { box-shadow: 0 0 0 0 rgba(255, 107, 26, 0.5); }
+  50% { box-shadow: 0 0 0 8px rgba(255, 107, 26, 0); }
+}
+
+.progress-label {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.03em;
+}
+
+.progress-step.completed .progress-label,
+.progress-step.current .progress-label {
+  color: var(--orange-bright);
+  font-weight: 500;
+}
+
+.progress-bar-track {
+  position: absolute;
+  top: 7px;
+  left: 10%;
+  right: 10%;
+  height: 2px;
+  background: var(--steel-fog);
+  z-index: 1;
+}
+
+.progress-bar-fill {
+  height: 100%;
+  background: var(--orange-bright);
+  width: 0;
+  transition: width 1s ease;
+}
+
+.progress-bar-fill.animated {
+  width: 50%;
+}
+
+/* Status Log */
+.status-log {
+  background: var(--steel-dark);
+  padding: 2rem;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+}
+
+.status-log-entry {
+  padding: 0.6rem 0;
+  color: var(--steel-pale);
+  border-bottom: 1px solid var(--steel-mid);
+  opacity: 0;
+  transform: translateY(8px);
+  transition: opacity 0.4s ease, transform 0.4s ease;
+}
+
+.status-log-entry.visible {
+  opacity: 1;
+  transform: translateY(0);
+}
+
+.status-log-entry .log-time {
+  color: var(--orange-bright);
+  margin-right: 0.75rem;
+}
+
+/* Demo Note Banner */
+.demo-note {
+  background: var(--orange-pale);
+  padding: 1rem 1.5rem;
+  border-radius: 2px;
+  text-align: center;
+  margin-top: 2rem;
+  font-size: 0.9rem;
+  color: var(--orange-deep);
+}
+
+.demo-note i {
+  margin-right: 0.5rem;
+}

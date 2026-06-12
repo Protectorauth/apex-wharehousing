@@ -1,0 +1,162 @@
+.map-container {
+  position: relative;
+  width: 100%;
+  max-width: 600px;
+  margin: 0 auto;
+}
+
+.map-container.large {
+  max-width: 800px;
+}
+
+.nz-map {
+  width: 100%;
+  height: auto;
+}
+
+.nz-map .island {
+  fill: var(--steel-mid);
+  stroke: var(--steel-light);
+  stroke-width: 1;
+}
+
+.nz-map .island:hover {
+  fill: var(--steel-light);
+}
+
+/* Map Markers */
+.map-marker {
+  cursor: pointer;
+}
+
+.map-marker .marker-dot,
+.map-marker .marker-shape {
+  transition: transform 0.2s ease, fill 0.2s ease;
+  transform-box: fill-box;
+  transform-origin: center;
+}
+
+.map-marker:hover .marker-dot,
+.map-marker.active .marker-dot,
+.map-marker:hover .marker-shape,
+.map-marker.active .marker-shape {
+  transform: scale(1.4);
+}
+
+.map-marker:hover .marker-dot,
+.map-marker.active .marker-dot {
+  fill: var(--orange-glow);
+}
+
+.map-marker:hover .marker-shape,
+.map-marker.active .marker-shape {
+  fill: var(--orange-glow);
+}
+
+.map-marker .marker-dot {
+  fill: var(--orange-bright);
+  stroke: var(--white);
+  stroke-width: 1.5;
+}
+
+.map-marker .marker-pulse {
+  fill: var(--orange-bright);
+  opacity: 0;
+  animation: markerPulse 2s ease infinite;
+}
+
+@keyframes markerPulse {
+  0% { opacity: 0.6; r: 6; }
+  100% { opacity: 0; r: 16; }
+}
+
+/* Diamond markers for network page */
+.map-marker.diamond .marker-shape {
+  fill: var(--orange-bright);
+  stroke: var(--white);
+  stroke-width: 1.5;
+}
+
+.map-marker.diamond:hover .marker-shape,
+.map-marker.diamond.active .marker-shape {
+  fill: var(--orange-glow);
+}
+
+/* Route lines on map */
+.map-routes .route-path {
+  stroke: var(--orange-bright);
+  stroke-width: 1.5;
+  fill: none;
+  stroke-dasharray: 8 4;
+  opacity: 0.5;
+}
+
+.map-routes .route-path.drawn {
+  animation: drawRouteScroll 2s ease forwards;
+}
+
+/* Map Tooltip */
+.map-tooltip {
+  position: absolute;
+  background: var(--steel-dark);
+  border: 1px solid var(--orange-bright);
+  padding: 0.75rem 1rem;
+  border-radius: 2px;
+  pointer-events: none;
+  opacity: 0;
+  transition: opacity 0.2s ease;
+  z-index: 10;
+  min-width: 160px;
+}
+
+.map-tooltip.visible {
+  opacity: 1;
+}
+
+.map-tooltip-name {
+  font-family: var(--font-display);
+  font-size: 0.9rem;
+  font-weight: 600;
+  color: var(--white);
+}
+
+.map-tooltip-size {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--orange-bright);
+  margin-top: 0.25rem;
+}
+
+/* Home network preview map wrapper */
+.home-map-wrap {
+  position: relative;
+  max-width: 500px;
+  margin: 0 auto;
+}
+
+.home-map-wrap .map-routes {
+  position: absolute;
+  inset: 0;
+}
+
+.network-map-section {
+  display: grid;
+  gap: 3rem;
+}
+
+.network-map-section .map-container {
+  max-width: 700px;
+}
+
+/* Marker labels */
+.marker-label {
+  font-family: var(--font-mono);
+  font-size: 8px;
+  fill: var(--steel-pale);
+  text-anchor: middle;
+}
+
+.map-marker:hover + .marker-label,
+.map-marker.active + .marker-label {
+  fill: var(--orange-bright);
+}

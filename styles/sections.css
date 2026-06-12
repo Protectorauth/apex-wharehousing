@@ -1,0 +1,568 @@
+/* About Page */
+.story-grid {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+}
+
+.story-text {
+  font-size: 1.05rem;
+  line-height: 1.8;
+  color: var(--text-dark);
+}
+
+.story-text-mi {
+  font-size: 0.9rem;
+  color: var(--steel-light);
+  margin-top: 1.5rem;
+  line-height: 1.7;
+  font-style: italic;
+}
+
+/* Operations Log Timeline */
+.ops-log {
+  background: var(--steel-dark);
+  padding: 3rem 2rem;
+  border-radius: 2px;
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  position: relative;
+}
+
+.ops-log-line {
+  padding: 0.75rem 0;
+  color: var(--steel-pale);
+  border-bottom: 1px solid var(--steel-mid);
+  opacity: 0;
+  transform: translateX(-10px);
+  transition: opacity 0.5s ease, transform 0.5s ease;
+}
+
+.ops-log-line.visible {
+  opacity: 1;
+  transform: translateX(0);
+}
+
+.ops-log-line .timestamp {
+  color: var(--orange-bright);
+  margin-right: 0.75rem;
+}
+
+/* Leadership Grid */
+.team-grid {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1.5rem;
+}
+
+.team-card {
+  background: var(--off-white);
+  padding: 1.5rem;
+  border-radius: 2px;
+  text-align: center;
+}
+
+.team-photo {
+  width: 100%;
+  aspect-ratio: 1;
+  background: var(--steel-mid);
+  border-radius: 2px;
+  margin-bottom: 1.25rem;
+  position: relative;
+  overflow: hidden;
+}
+
+.team-photo::before,
+.team-photo::after {
+  content: '';
+  position: absolute;
+  width: 14px;
+  height: 14px;
+  border-color: var(--orange-bright);
+  border-style: solid;
+  z-index: 2;
+  pointer-events: none;
+}
+
+.team-photo::before {
+  top: 8px;
+  left: 8px;
+  border-width: 2px 0 0 2px;
+}
+
+.team-photo::after {
+  bottom: 8px;
+  right: 8px;
+  border-width: 0 2px 2px 0;
+}
+
+.team-photo img {
+  width: 100%;
+  height: 100%;
+  object-fit: cover;
+  object-position: center top;
+  display: block;
+}
+
+.team-name {
+  font-family: var(--font-display);
+  font-size: 1.1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.team-role {
+  font-size: 0.85rem;
+  color: var(--text-mid);
+  margin-bottom: 0.25rem;
+}
+
+.team-role-mi {
+  font-size: 0.8rem;
+  color: var(--steel-light);
+  margin-bottom: 0.75rem;
+}
+
+.team-id {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--orange-bright);
+  background: var(--orange-pale);
+  display: inline-block;
+  padding: 0.2rem 0.5rem;
+  border-radius: 2px;
+}
+
+/* Certifications */
+.cert-strip {
+  display: grid;
+  grid-template-columns: repeat(4, 1fr);
+  gap: 1rem;
+}
+
+.cert-badge {
+  background: var(--off-white);
+  border: 1px solid var(--steel-fog);
+  padding: 1.5rem 1rem;
+  text-align: center;
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  font-weight: 500;
+  color: var(--text-dark);
+  border-radius: 2px;
+}
+
+/* Services Page */
+.service-section {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 4rem;
+  align-items: center;
+  padding: 4rem 0;
+  border-bottom: 1px solid var(--steel-fog);
+}
+
+.service-section.reverse {
+  direction: rtl;
+}
+
+.service-section.reverse > * {
+  direction: ltr;
+}
+
+.service-eyebrow {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--orange-bright);
+  letter-spacing: 0.15em;
+  margin-bottom: 0.75rem;
+}
+
+.service-section-title {
+  font-size: var(--text-h2);
+  margin-bottom: 0.25rem;
+}
+
+.service-section-title-mi {
+  font-size: var(--text-h3);
+  font-weight: 400;
+  color: var(--steel-light);
+  margin-bottom: 1.25rem;
+}
+
+.service-section-desc {
+  color: var(--text-mid);
+  line-height: 1.8;
+  margin-bottom: 1.5rem;
+}
+
+.service-features {
+  display: grid;
+  gap: 0.6rem;
+  margin-bottom: 1.5rem;
+}
+
+.service-features li {
+  display: grid;
+  grid-template-columns: auto 1fr;
+  gap: 0.75rem;
+  align-items: center;
+  font-size: 0.9rem;
+  color: var(--text-dark);
+}
+
+.service-features li::before {
+  content: '';
+  width: 8px;
+  height: 8px;
+  background: var(--orange-bright);
+  border-radius: 1px;
+}
+
+.spec-table {
+  width: 100%;
+  margin-bottom: 1.5rem;
+  border-collapse: collapse;
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+}
+
+.spec-table tr {
+  border-bottom: 1px solid var(--steel-fog);
+}
+
+.spec-table td {
+  padding: 0.5rem 0;
+}
+
+.spec-table td:first-child {
+  color: var(--text-mid);
+  width: 40%;
+}
+
+.spec-table td:last-child {
+  color: var(--text-dark);
+  font-weight: 500;
+}
+
+/* Workflow Diagram */
+.workflow-section {
+  padding: 5rem 0;
+  position: relative;
+}
+
+.workflow-grid {
+  display: grid;
+  grid-template-columns: repeat(6, 1fr);
+  gap: 1rem;
+  position: relative;
+  z-index: 2;
+}
+
+.workflow-box {
+  background: var(--steel-mid);
+  padding: 1.25rem 0.75rem;
+  text-align: center;
+  border-radius: 2px;
+  border-top: 2px solid var(--orange-bright);
+}
+
+.workflow-box i {
+  font-size: 1.5rem;
+  color: var(--orange-bright);
+  margin-bottom: 0.5rem;
+}
+
+.workflow-box span {
+  display: block;
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--steel-pale);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.workflow-svg {
+  position: absolute;
+  top: 50%;
+  left: 0;
+  right: 0;
+  transform: translateY(-50%);
+  z-index: 1;
+  pointer-events: none;
+}
+
+/* Network Page - Facility Cards */
+.facility-grid {
+  display: grid;
+  grid-template-columns: repeat(5, 1fr);
+  gap: 1.25rem;
+}
+
+.facility-card {
+  background: var(--off-white);
+  padding: 1.5rem;
+  border-radius: 2px;
+  transition: all 0.3s ease;
+  position: relative;
+}
+
+.facility-card::before,
+.facility-card::after {
+  content: '';
+  position: absolute;
+  width: 12px;
+  height: 12px;
+  border-color: var(--orange-bright);
+  border-style: solid;
+}
+
+.facility-card::before {
+  top: 6px;
+  left: 6px;
+  border-width: 2px 0 0 2px;
+}
+
+.facility-card::after {
+  bottom: 6px;
+  right: 6px;
+  border-width: 0 2px 2px 0;
+}
+
+.facility-card.active {
+  border-left: 4px solid var(--orange-bright);
+  transform: scale(1.03);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.1);
+}
+
+.facility-coords {
+  font-family: var(--font-mono);
+  font-size: 0.7rem;
+  color: var(--text-mid);
+  margin-bottom: 0.5rem;
+}
+
+.facility-name {
+  font-family: var(--font-display);
+  font-size: 1rem;
+  font-weight: 600;
+  margin-bottom: 0.25rem;
+}
+
+.facility-size {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--orange-bright);
+  margin-bottom: 0.75rem;
+}
+
+.facility-tags {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 0.4rem;
+}
+
+/* Capacity Dashboard */
+.capacity-section {
+  padding: 4rem 0;
+}
+
+.capacity-bars {
+  display: grid;
+  gap: 1.5rem;
+  max-width: 800px;
+  margin: 0 auto;
+}
+
+.capacity-item {
+  display: grid;
+  grid-template-columns: 120px 1fr 60px;
+  gap: 1rem;
+  align-items: center;
+}
+
+.capacity-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--steel-pale);
+}
+
+.capacity-track {
+  height: 8px;
+  background: var(--steel-mid);
+  border-radius: 1px;
+  overflow: hidden;
+}
+
+.capacity-fill {
+  height: 100%;
+  background: var(--orange-bright);
+  width: 0;
+  transition: width 1.2s ease;
+  border-radius: 1px;
+}
+
+.capacity-fill.animated {
+  width: var(--fill-width);
+}
+
+.capacity-pct {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--orange-bright);
+  text-align: right;
+}
+
+/* Contact Page */
+.contact-grid {
+  display: grid;
+  grid-template-columns: 1fr 1.2fr;
+  gap: 4rem;
+}
+
+.contact-info {
+  display: grid;
+  gap: 1.5rem;
+  align-content: start;
+}
+
+.contact-item-label {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--orange-bright);
+  text-transform: uppercase;
+  letter-spacing: 0.1em;
+  margin-bottom: 0.25rem;
+}
+
+.contact-item-value {
+  font-size: 1rem;
+  color: var(--text-dark);
+}
+
+.contact-social {
+  display: grid;
+  grid-auto-flow: column;
+  gap: 1rem;
+  justify-content: start;
+  margin-top: 0.5rem;
+}
+
+.contact-social a {
+  color: var(--steel-light);
+  font-size: 1.5rem;
+  transition: color var(--transition);
+}
+
+.contact-social a:hover {
+  color: var(--orange-bright);
+}
+
+/* Form */
+.quote-form {
+  display: grid;
+  gap: 1.25rem;
+}
+
+.form-group {
+  display: grid;
+  gap: 0.4rem;
+}
+
+.form-group label {
+  font-family: var(--font-mono);
+  font-size: var(--text-small);
+  color: var(--text-mid);
+  text-transform: uppercase;
+  letter-spacing: 0.05em;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+  padding: 0.75rem 1rem;
+  border: 1px solid var(--steel-fog);
+  border-radius: 2px;
+  background: var(--white);
+  color: var(--text-dark);
+  transition: border-color var(--transition);
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+  outline: none;
+  border-color: var(--orange-bright);
+}
+
+.form-group textarea {
+  min-height: 120px;
+  resize: vertical;
+}
+
+.form-success {
+  background: var(--steel-dark);
+  color: var(--success-green);
+  font-family: var(--font-mono);
+  font-size: var(--text-mono);
+  padding: 1rem 1.25rem;
+  border-radius: 2px;
+  border-left: 3px solid var(--success-green);
+  display: none;
+}
+
+.form-success.show {
+  display: block;
+  animation: fadeIn 0.5s ease;
+}
+
+@keyframes fadeIn {
+  from { opacity: 0; transform: translateY(8px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+
+/* Network Preview on Home */
+.network-preview {
+  position: relative;
+  padding: 5rem 0;
+}
+
+.network-preview-content {
+  display: grid;
+  grid-template-columns: 1fr auto;
+  gap: 2rem;
+  align-items: end;
+  margin-top: 2rem;
+}
+
+.network-link {
+  font-family: var(--font-display);
+  font-weight: 600;
+  color: var(--orange-bright);
+  font-size: 1.1rem;
+  transition: color var(--transition);
+}
+
+.network-link:hover {
+  color: var(--orange-glow);
+}
+
+.network-link i {
+  margin-left: 0.5rem;
+}
+
+/* Locations Mini Map */
+.locations-mini {
+  text-align: center;
+  padding: 3rem 0;
+}
+
+.locations-mini .section-subtitle {
+  margin-bottom: 2rem;
+}
+
+.mini-map-wrap {
+  max-width: 400px;
+  margin: 0 auto;
+}
