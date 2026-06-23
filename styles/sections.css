@@ -441,6 +441,18 @@
   color: var(--text-dark);
 }
 
+.contact-item-value.address-lines {
+  line-height: 1.7;
+}
+
+.facility-address {
+  font-family: var(--font-mono);
+  font-size: 0.75rem;
+  color: var(--text-mid);
+  margin-bottom: 0.75rem;
+  line-height: 1.5;
+}
+
 .contact-social {
   display: grid;
   grid-auto-flow: column;
